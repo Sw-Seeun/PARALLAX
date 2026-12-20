@@ -1,0 +1,5 @@
+﻿PARALLAX / RIVER — Korean synthetic voice
+The ten WAV clips in this directory were generated locally for the character RIVER with Supertone Supertonic 2, preset F1.
+Model card https://huggingface.co/Supertone/supertonic-2
+Model license https://huggingface.co/Supertone/supertonic-2/blob/main/LICENSE
+The game contains the rendered voice clips. No model weights or voice preset files are bundled.
